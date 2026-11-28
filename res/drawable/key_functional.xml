@@ -2,9 +2,21 @@
 <ripple xmlns:android="http://schemas.android.com/apk/res/android"
     android:color="#55FFFFFF">
     <item>
-        <shape android:shape="rectangle">
-            <solid android:color="@color/key_bg_green"/>
-            <corners android:radius="8dp"/>
-        </shape>
+        <selector>
+            <!-- 按下时的背景色（变深：深墨绿） -->
+            <item android:state_pressed="true">
+                <shape android:shape="rectangle">
+                    <solid android:color="#2E6A12"/>
+                    <corners android:radius="6dp"/>
+                </shape>
+            </item>
+            <!-- 正常状态下的背景色（深草绿） -->
+            <item>
+                <shape android:shape="rectangle">
+                    <solid android:color="#43961c"/>
+                    <corners android:radius="6dp"/>
+                </shape>
+            </item>
+        </selector>
     </item>
 </ripple>
