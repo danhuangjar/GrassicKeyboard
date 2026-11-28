@@ -8,43 +8,62 @@
 package dev.pages.grassic.grassickeyboard;
 
 public final class R {
+  public static final class color {
+    public static final int bg_keyboard=0x7f010000;
+    public static final int key_bg_green=0x7f010001;
+    public static final int key_bg_white=0x7f010002;
+    public static final int key_text_black=0x7f010003;
+    public static final int key_text_white=0x7f010004;
+  }
+  public static final class drawable {
+    public static final int key_functional=0x7f020000;
+    public static final int key_normal=0x7f020001;
+  }
+  public static final class font {
+    public static final int inter=0x7f030000;
+  }
   public static final class id {
-    public static final int k_a=0x7f010000;
-    public static final int k_b=0x7f010001;
-    public static final int k_c=0x7f010002;
-    public static final int k_d=0x7f010003;
-    public static final int k_del=0x7f010004;
-    public static final int k_e=0x7f010005;
-    public static final int k_enter=0x7f010006;
-    public static final int k_f=0x7f010007;
-    public static final int k_g=0x7f010008;
-    public static final int k_h=0x7f010009;
-    public static final int k_i=0x7f01000a;
-    public static final int k_j=0x7f01000b;
-    public static final int k_k=0x7f01000c;
-    public static final int k_l=0x7f01000d;
-    public static final int k_m=0x7f01000e;
-    public static final int k_n=0x7f01000f;
-    public static final int k_num=0x7f010010;
-    public static final int k_o=0x7f010011;
-    public static final int k_p=0x7f010012;
-    public static final int k_q=0x7f010013;
-    public static final int k_r=0x7f010014;
-    public static final int k_s=0x7f010015;
-    public static final int k_shift=0x7f010016;
-    public static final int k_space=0x7f010017;
-    public static final int k_t=0x7f010018;
-    public static final int k_u=0x7f010019;
-    public static final int k_v=0x7f01001a;
-    public static final int k_w=0x7f01001b;
-    public static final int k_x=0x7f01001c;
-    public static final int k_y=0x7f01001d;
-    public static final int k_z=0x7f01001e;
+    public static final int k_a=0x7f040000;
+    public static final int k_b=0x7f040001;
+    public static final int k_c=0x7f040002;
+    public static final int k_d=0x7f040003;
+    public static final int k_del=0x7f040004;
+    public static final int k_e=0x7f040005;
+    public static final int k_enter=0x7f040006;
+    public static final int k_f=0x7f040007;
+    public static final int k_g=0x7f040008;
+    public static final int k_h=0x7f040009;
+    public static final int k_i=0x7f04000a;
+    public static final int k_j=0x7f04000b;
+    public static final int k_k=0x7f04000c;
+    public static final int k_l=0x7f04000d;
+    public static final int k_m=0x7f04000e;
+    public static final int k_n=0x7f04000f;
+    public static final int k_num=0x7f040010;
+    public static final int k_o=0x7f040011;
+    public static final int k_p=0x7f040012;
+    public static final int k_q=0x7f040013;
+    public static final int k_r=0x7f040014;
+    public static final int k_s=0x7f040015;
+    public static final int k_shift=0x7f040016;
+    public static final int k_space=0x7f040017;
+    public static final int k_t=0x7f040018;
+    public static final int k_u=0x7f040019;
+    public static final int k_v=0x7f04001a;
+    public static final int k_w=0x7f04001b;
+    public static final int k_x=0x7f04001c;
+    public static final int k_y=0x7f04001d;
+    public static final int k_z=0x7f04001e;
   }
   public static final class layout {
-    public static final int keyboard=0x7f020000;
+    public static final int keyboard=0x7f050000;
+  }
+  public static final class style {
+    public static final int KeyBase=0x7f060000;
+    public static final int KeyFunctional=0x7f060001;
+    public static final int KeyNormal=0x7f060002;
   }
   public static final class xml {
-    public static final int method=0x7f030000;
+    public static final int method=0x7f070000;
   }
 }

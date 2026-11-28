@@ -3,12 +3,17 @@ package dev.pages.grassic.grassickeyboard;
 import android.inputmethodservice.InputMethodService;
 import android.view.View;
 import android.view.inputmethod.InputConnection;
-import android.widget.Button;
+import android.widget.TextView;
 
 public class GrassicInputMethodService extends InputMethodService {
     private boolean isShifted = false;
     private boolean isCapsLock = false;
     private long lastShiftClickTime = 0;
+
+    @Override
+    public boolean onEvaluateFullscreenMode() { return false; }
+    @Override
+    public boolean onEvaluateInputViewShown() { return true; }
 
     @Override
     public View onCreateInputView() {
@@ -21,12 +26,12 @@ public class GrassicInputMethodService extends InputMethodService {
         };
         
         for (int id : letterIds) {
-            Button btn = view.findViewById(id);
+            TextView btn = view.findViewById(id);
             if (btn != null) {
                 btn.setOnClickListener(new View.OnClickListener() {
                     @Override
                     public void onClick(View v) {
-                        String text = ((Button) v).getText().toString();
+                        String text = ((TextView) v).getText().toString();
                         if (isShifted || isCapsLock) text = text.toUpperCase();
                         commitText(text);
                         if (!isCapsLock) {
@@ -38,7 +43,7 @@ public class GrassicInputMethodService extends InputMethodService {
             }
         }
 
-        Button shiftBtn = view.findViewById(R.id.k_shift);
+        TextView shiftBtn = view.findViewById(R.id.k_shift);
         if (shiftBtn != null) {
             shiftBtn.setOnClickListener(new View.OnClickListener() {
                 @Override
@@ -56,7 +61,7 @@ public class GrassicInputMethodService extends InputMethodService {
             });
         }
 
-        Button delBtn = view.findViewById(R.id.k_del);
+        TextView delBtn = view.findViewById(R.id.k_del);
         if (delBtn != null) {
             delBtn.setOnClickListener(new View.OnClickListener() {
                 @Override
@@ -67,7 +72,7 @@ public class GrassicInputMethodService extends InputMethodService {
             });
         }
 
-        Button spaceBtn = view.findViewById(R.id.k_space);
+        TextView spaceBtn = view.findViewById(R.id.k_space);
         if (spaceBtn != null) {
             spaceBtn.setOnClickListener(new View.OnClickListener() {
                 @Override
@@ -75,7 +80,7 @@ public class GrassicInputMethodService extends InputMethodService {
             });
         }
 
-        Button enterBtn = view.findViewById(R.id.k_enter);
+        TextView enterBtn = view.findViewById(R.id.k_enter);
         if (enterBtn != null) {
             enterBtn.setOnClickListener(new View.OnClickListener() {
                 @Override
@@ -93,7 +98,7 @@ public class GrassicInputMethodService extends InputMethodService {
             R.id.k_z, R.id.k_x, R.id.k_c, R.id.k_v, R.id.k_b, R.id.k_n, R.id.k_m
         };
         for (int id : letterIds) {
-            Button btn = view.findViewById(id);
+            TextView btn = view.findViewById(id);
             if (btn != null) {
                 String base = btn.getText().toString();
                 btn.setText((isShifted || isCapsLock) ? base.toUpperCase() : base.toLowerCase());
