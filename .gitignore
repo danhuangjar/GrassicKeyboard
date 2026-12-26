@@ -1,0 +1,17 @@
+# 签名密钥（绝对不能上传）
+*.keystore
+*.jks
+MANIFEST.MF
+
+# 构建产物
+*.apk
+*.aab
+build/
+
+# 工具链和依赖
+android-sdk/
+r8.jar
+
+# 临时文件
+*.log
+.DS_Store
