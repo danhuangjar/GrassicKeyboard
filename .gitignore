@@ -1,17 +1,38 @@
-# 签名密钥（绝对不能上传）
+# ===== 签名密钥与凭据（绝不提交）=====
 *.keystore
 *.jks
+*.ks
+keystore.env
+*.kscfg
 MANIFEST.MF
+*.pem
+*.p12
+*.key
 
-# 构建产物
+# ===== 构建产物 =====
+build/
+bin/
+gen/
+out/
 *.apk
 *.aab
-build/
+*.ap_
+*.dex
+*.class
+*.idsig
 
-# 工具链和依赖
+# ===== 依赖与工具链 =====
 android-sdk/
 r8.jar
+local.properties
 
-# 临时文件
-*.log
+# ===== IDE / 编辑器 =====
+.idea/
+*.iml
+.vscode/
+
+# ===== 系统 / 临时 =====
 .DS_Store
+Thumbs.db
+*.log
+*.tmp

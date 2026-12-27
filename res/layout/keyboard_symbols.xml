@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:background="@color/bg_keyboard"
+    android:padding="4dp">
+
+    <!-- 符号第一行（10 键，文字由 Java 按出现顺序赋值，避免 @ ? & < > 的 XML 解析问题） -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="42dp" android:orientation="horizontal">
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+    </LinearLayout>
+
+    <!-- 符号第二行 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="42dp" android:orientation="horizontal">
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+    </LinearLayout>
+
+    <!-- 符号第三行 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="42dp" android:orientation="horizontal">
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+        <TextView android:tag="commit" android:layout_weight="1" style="@style/KeyNormal"/>
+    </LinearLayout>
+
+    <!-- 第四行 返回字母 空格 删除 回车 -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="42dp" android:orientation="horizontal">
+        <TextView android:id="@+id/s_abc" android:text="ABC" android:layout_weight="1.5" style="@style/KeyFunctional"/>
+        <TextView android:id="@+id/s_space" android:text="Space" android:layout_weight="3.5" style="@style/KeyNormal"/>
+        <TextView android:id="@+id/s_del" android:text="⌫" android:layout_weight="1.5" style="@style/KeyFunctional"/>
+        <TextView android:id="@+id/s_enter" android:text="Enter" android:layout_weight="1.5" style="@style/KeyFunctional"/>
+    </LinearLayout>
+</LinearLayout>
